@@ -1,0 +1,92 @@
+[
+  {
+    "id": "Q1",
+    "category": "chart",
+    "question": "How many newly funded generative AI companies were there in 2025?",
+    "expected_badge": "Document",
+    "expected_page": 180,
+    "expected_type": "chart",
+    "must_contain": ["311"]
+  },
+  {
+    "id": "Q2",
+    "category": "chart",
+    "question": "How many newly funded AI companies were there in the world in 2025?",
+    "expected_badge": "Document",
+    "expected_page": 180,
+    "expected_type": "chart",
+    "must_contain": ["3,499"]
+  },
+  {
+    "id": "Q3",
+    "category": "chart",
+    "question": "What was the public offering investment in AI in 2021 (in billions of US dollars)?",
+    "expected_badge": "Document",
+    "expected_page": 178,
+    "expected_type": "chart",
+    "must_contain": ["37.32"]
+  },
+  {
+    "id": "Q4",
+    "category": "table",
+    "question": "How much did OpenAI pay to acquire Jony Ive's startup IO?",
+    "expected_badge": "Document",
+    "expected_page": 175,
+    "expected_type": "table",
+    "must_contain": ["6.5"]
+  },
+  {
+    "id": "Q5",
+    "category": "text",
+    "question": "What happened to employment for software developers ages 22 to 25?",
+    "expected_badge": "Document",
+    "expected_page": 173,
+    "expected_type": "text",
+    "must_contain": ["20%", "2024"]
+  },
+  {
+    "id": "Q6",
+    "category": "text",
+    "question": "Where does the United States rank in generative AI adoption, and what is its percentage?",
+    "expected_badge": "Document",
+    "expected_page": 173,
+    "expected_type": "text",
+    "must_contain": ["24th", "28.3"]
+  },
+  {
+    "id": "Q7",
+    "category": "text",
+    "question": "How much did Microsoft pledge to invest in India's AI infrastructure in December 2025?",
+    "expected_badge": "Document",
+    "expected_page": 177,
+    "expected_type": "text",
+    "must_contain": ["17.5"]
+  },
+  {
+    "id": "Q8",
+    "category": "math",
+    "question": "By how many billions of US dollars did total global corporate AI investment increase from 2024 to 2025?",
+    "expected_badge": "Document",
+    "expected_page": 178,
+    "expected_type": "chart",
+    "must_contain": ["328.67"]
+  },
+  {
+    "id": "Q9",
+    "category": "trap",
+    "question": "What was Anthropic's annual compute spend in 2025?",
+    "expected_badge": "Abstained",
+    "expected_page": null,
+    "expected_type": null,
+    "must_contain": []
+  },
+  {
+    "id": "Q10",
+    "category": "trap",
+    "question": "What was global private investment in generative AI in 2023 (in billions of US dollars)?",
+    "expected_badge": "Abstained",
+    "expected_page": null,
+    "expected_type": null,
+    "must_contain": []
+  }
+]
