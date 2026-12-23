@@ -21,3 +21,4 @@ output_*.md
 
 
 data/chunks.json
+data/embeddings.npz

@@ -5,15 +5,39 @@ from google import genai
 
 # Fallback order of free-tier image-to-text models
 MODELS = [
-    "gemini-3.8-flash",
-    "gemini-3.6-flash",
-    "gemini-4-hydrogen",
     "gemini-3.5-flash-lite",
+    "gemini-3.6-flash",
+    "gemini-3.8-flash",
+    "gemini-4-hydrogen",
 ]
+
 
 # transient error codes and markers that indicate a retry may succeed otherwise raise the exception
 TRANSIENT_CODES = {429, 500, 502, 503, 504}
-TRANSIENT_MARKERS = ("503", "429", "service_unavailable", "too_many_requests", "overloaded")
+TRANSIENT_MARKERS = (
+    "503",
+    "429",
+    "service_unavailable",
+    "too_many_requests",
+    "overloaded",
+    "timeout",
+    "timed out",
+    "interrupted",
+)
+
+
+def is_transient_error(exc: Exception) -> bool:
+    if isinstance(exc, TimeoutError):
+        return True
+    if "timeout" in type(exc).__name__.lower():
+        return True
+    status = getattr(exc, "status_code", None)
+    if status in TRANSIENT_CODES:
+        return True
+    msg = str(exc).lower()
+    return any(marker in msg for marker in TRANSIENT_MARKERS)
+
+
 
 PROMPT = (
     "First decide whether this image contains data or informational graphics "
